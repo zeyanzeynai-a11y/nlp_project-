@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1-score,Mixed-text accuracy
+Rule-Based,0.999400479616307,0.9994011976047904,0.999400479616307,0.9994004794008244,1.0
+Naive Bayes,1.0,1.0,1.0,1.0,0.9
+Logistic Regression,1.0,1.0,1.0,1.0,0.95
+SVM,1.0,1.0,1.0,1.0,1.0
